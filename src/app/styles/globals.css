@@ -1,0 +1,31 @@
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f8f9fa;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #222;
+}
+
+section {
+  padding: 1rem 2rem;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 1rem;
+  }
+  h2 {
+    font-size: 1.3rem;
+  }
+}

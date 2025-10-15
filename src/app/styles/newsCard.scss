@@ -1,0 +1,34 @@
+.news-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 1rem;
+  transition: transform 0.2s;
+
+  &:hover {
+    transform: scale(1.02);
+  }
+
+  img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .content {
+    padding: 1rem;
+    h3 {
+      margin: 0.5rem 0;
+      font-size: 1.1rem;
+    }
+    p {
+      font-size: 0.9rem;
+      color: #555;
+    }
+    a {
+      text-decoration: none;
+      color: #f39c12;
+      font-weight: bold;
+    }
+  }
+}

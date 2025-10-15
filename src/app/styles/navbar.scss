@@ -1,0 +1,31 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #1a1a1a;
+  color: #fff;
+
+  .links a {
+    margin-left: 1rem;
+    text-decoration: none;
+    color: #fff;
+    transition: color 0.2s;
+
+    &:hover {
+      color: #f39c12;
+    }
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    .links {
+      margin-top: 0.5rem;
+      display: flex;
+      flex-direction: column;
+      a {
+        margin: 0.3rem 0;
+      }
+    }
+  }
+}
